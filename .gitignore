@@ -1,3 +1,5 @@
+# Ignore node_modules in all folders
+node_modules/
 /**/node_modules/
 /**/.env
 /**/.dist
