@@ -16,3 +16,4 @@ const ans = sum(1, 2);
 
 // printing the result to the console
 console.log(ans);
+
